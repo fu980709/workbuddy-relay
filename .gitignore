@@ -1,0 +1,26 @@
+# Local records and client configuration
+.workbuddy/
+.workbuddy-relay/
+接续交接.md
+*.relay-backup
+.env
+.env.*
+
+# Build and test output
+/outputs/
+/dist/
+/workbuddy-relay
+*.exe
+*.syso
+*.test
+*.app/
+*.zip
+*.out
+*.log
+__pycache__/
+
+# Editor and operating system metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
